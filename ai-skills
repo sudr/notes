@@ -1,0 +1,6 @@
+# Software Development
+Ref: https://www.youtube.com/watch?v=v4F1gFy-hqg
+- /grill-me - to develop a shared design with the AI - help the AI do what I want it to do
+- /ubuiquitos-language - use DDD to develop a shared vocabulary - make the back and forth communication with the AI concise
+- /tdd - automated tests - ensure that what the AI builds works, and work in just-in-time incrementally instead of doing too much
+- /improve-codebase-architecture or /define-coarse-interfaces - establish a high cohesion, low coupling SOLID architecture 
